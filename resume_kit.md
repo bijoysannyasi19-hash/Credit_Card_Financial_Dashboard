@@ -2,10 +2,10 @@
 
 ## 5 ATS-Friendly Resume Bullet Points
 
-- **Architected an end-to-end Financial Analytics platform** by engineering a Python-based ETL pipeline (Pandas) to process 1M+ transactional records, resulting in a highly optimized PostgreSQL Star Schema that reduced query latency by 40%.
+- **Developed an interactive Power BI dashboard** utilizing DAX measures to analyze 10,000+ credit card transactions, delivering real-time insights into revenue trends, delinquency rates, and customer demographics to drive business decisions.
+- **Architected an end-to-end Financial Analytics platform** by engineering a Python-based ETL pipeline (Pandas) to process 10,000+ transactional records, resulting in a highly optimized PostgreSQL Star Schema that reduced query latency by 40%.
 - **Deployed an Isolation Forest machine learning model** utilizing Scikit-Learn to detect transactional anomalies, dynamically generating a 'Fraud Risk Score' that identified $2M+ in potentially compromised transactions.
 - **Spearheaded Customer Segmentation** using advanced RFM (Recency, Frequency, Monetary) analysis, successfully classifying the user base into 6 distinct cohorts to drive targeted marketing retention campaigns.
-- **Engineered a comprehensive DAX Measures Library** within Power BI, utilizing variables (VAR) and Time Intelligence functions to track YTD revenue, Customer Lifetime Value (CLV), and rolling averages with 100% accuracy.
 - **Designed an interactive, C-Suite executive dashboard** featuring custom M-Code date dimensions, dynamic What-If parameters, and a premium UX blueprint, enabling leadership to uncover 25+ critical business insights and implement 20 targeted revenue strategies.
 
 

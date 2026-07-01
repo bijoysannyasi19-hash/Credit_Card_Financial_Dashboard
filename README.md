@@ -7,7 +7,7 @@
 ## Project Overview
 The **Credit Card Financial Analytics & Risk Dashboard** is an enterprise-grade, end-to-end Business Intelligence solution designed to provide C-Suite executives with real-time visibility into customer spending behavior, revenue optimization, and fraud risk mitigation. 
 
-By integrating an automated Python ETL pipeline, Machine Learning (Isolation Forest) for anomaly detection, a highly optimized PostgreSQL Star Schema, and a dynamic Power BI interface, this project translates 1M+ rows of raw transactional data into actionable strategic insights.
+By integrating an automated Python ETL pipeline, Machine Learning (Isolation Forest) for anomaly detection, a highly optimized PostgreSQL Star Schema, and a dynamic Power BI interface, this project translates 10,000+ rows of raw transactional data into actionable strategic insights.
 
 ## Business Problem
 Financial institutions face massive data fragmentation, making it difficult to holistically assess customer lifetime value (CLV), accurately identify at-risk accounts, and dynamically track revenue by card category. Furthermore, rudimentary rule-based fraud detection yields too many false positives. This project solves these issues by creating a centralized, analytically rigorous data model and reporting suite.
